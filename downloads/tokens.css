@@ -1,0 +1,14 @@
+/* Alocano design tokens – verzia 1.0 (29. 11. 2026) */
+:root{
+  --alo-navy:#0A1235; --alo-midnight:#161E45; --alo-deep:#1A2350;
+  --alo-sky:#6FB6FF; --alo-pop:#2457E6; --alo-signal:#2B6FEF;
+  --alo-lime:#D7F15A; /* len akcia: CTA, „zdarma“ */
+  --alo-snow:#F5F7FC; --alo-white:#FFFFFF; --alo-slate:#4A5373; --alo-mist:#CFD6EE;
+  --alo-gain:#0B7A3E; --alo-gain-bg:#E3F6EC; --alo-loss:#B42318; --alo-loss-bg:#FDE8E8;
+  --alo-font-display:'Bricolage Grotesque','Arial Narrow',sans-serif;
+  --alo-font-text:Inter,Arial,sans-serif;
+  --alo-radius-input:12px; --alo-radius-card:20px; --alo-radius-pill:999px;
+  --alo-max:1200px;
+}
+.alo-display{font-family:var(--alo-font-display);font-weight:800;font-stretch:75%;text-transform:uppercase;line-height:.95;letter-spacing:-.01em}
+.alo-btn{display:inline-flex;align-items:center;gap:10px;background:var(--alo-lime);color:var(--alo-navy);font:700 18px/1 var(--alo-font-text);border-radius:var(--alo-radius-pill);padding:18px 30px;text-decoration:none}
